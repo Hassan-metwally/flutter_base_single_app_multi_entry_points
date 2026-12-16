@@ -15,7 +15,7 @@ import '../../../../authentication/presentation/update_phone/update_phone_page.d
 import '../../../../common/domain/entity/users/provider_entity.dart';
 import '../../../provider_main_page/models/provider_main_page_tabs_enum.dart';
 import '../../../provider_main_page/observer/provider_main_page_observer.dart';
-import '../../domain/use_cases/provider_update_profile_use_case.dart';
+import '../../domain/usecases/provider_update_profile_use_case.dart';
 import 'provider_personal_profile_cubit.dart';
 
 class ProviderPersonalProfilePage extends StatelessWidget {

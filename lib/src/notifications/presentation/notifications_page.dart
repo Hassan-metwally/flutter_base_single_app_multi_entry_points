@@ -14,7 +14,7 @@ import '../../select_role/app_role.dart';
 import '../../chat/domain/entities/chat_page_input.dart';
 import '../../chat/presentation/chat_page.dart';
 import '../domain/entities/norification_entity.dart';
-import '../domain/use_cases/read_notification_usecase.dart';
+import '../domain/usecases/read_notification_usecase.dart';
 import 'notifications_cubit.dart';
 
 part 'widgets/notification_card.dart';
