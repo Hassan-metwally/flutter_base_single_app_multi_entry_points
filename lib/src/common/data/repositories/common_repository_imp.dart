@@ -2,8 +2,8 @@ import 'package:dartz/dartz.dart';
 import 'package:injectable/injectable.dart';
 
 import '../../../../core/core.dart';
-import '../../domain/entity/city_entity.dart';
-import '../../domain/entity/common_entity.dart';
+import '../../domain/entities/city_entity.dart';
+import '../../domain/entities/common_entity.dart';
 import '../../domain/repositories/common_repository.dart';
 import '../datasources/common_data_source.dart';
 import '../models/api_city_model.dart';

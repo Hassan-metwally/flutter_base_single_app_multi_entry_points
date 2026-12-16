@@ -3,7 +3,7 @@ import 'package:injectable/injectable.dart';
 
 import '../../../../../core/core.dart';
 import '../../../../common/data/models/users/api_provider_model.dart';
-import '../../../../common/domain/entity/users/provider_entity.dart';
+import '../../../../common/domain/entities/users/provider_entity.dart';
 import '../../../../select_role/app_role.dart';
 import '../../domain/repositories/provider_more_repository.dart';
 import '../../domain/usecases/provider_update_profile_use_case.dart';

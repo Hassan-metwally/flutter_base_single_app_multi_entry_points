@@ -4,7 +4,7 @@ import 'package:equatable/equatable.dart';
 import 'package:injectable/injectable.dart';
 
 import '../../../../core/core.dart';
-import '../../../common/domain/entity/common_entity.dart';
+import '../../../common/domain/entities/common_entity.dart';
 import '../../../notifications/helpers/firebase/firebase_helper.dart';
 import '../repositories/authentication_repository.dart';
 

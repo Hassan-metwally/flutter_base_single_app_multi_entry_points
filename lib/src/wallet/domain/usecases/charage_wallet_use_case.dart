@@ -2,7 +2,7 @@ import 'package:dartz/dartz.dart';
 import 'package:injectable/injectable.dart';
 
 import '../../../../core/core.dart';
-import '../../../common/domain/entity/invoice_entity.dart';
+import '../../../common/domain/entities/invoice_entity.dart';
 import '../repositories/wallet_repository.dart';
 
 @injectable

@@ -3,7 +3,7 @@ import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:injectable/injectable.dart';
 
 import '../../../../../core/core.dart';
-import '../../../../common/domain/entity/users/provider_entity.dart';
+import '../../../../common/domain/entities/users/provider_entity.dart';
 import '../../domain/usecases/provider_get_profile_use_case.dart';
 import '../../domain/usecases/provider_update_profile_use_case.dart';
 

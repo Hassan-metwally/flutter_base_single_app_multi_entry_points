@@ -1,6 +1,6 @@
 import '../../../../core/core.dart';
-import '../entity/menu/contact_us_entity.dart';
-import '../entity/menu/static_page_type_enum.dart';
+import '../entities/menu/contact_us_entity.dart';
+import '../entities/menu/static_page_type_enum.dart';
 import '../usecases/menu/send_contact_us_message_use_case.dart';
 
 abstract class MenuCommonRepository {

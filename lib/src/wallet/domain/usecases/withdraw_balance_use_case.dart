@@ -3,7 +3,7 @@ import 'package:equatable/equatable.dart';
 import 'package:injectable/injectable.dart';
 
 import '../../../../core/core.dart';
-import '../../../common/domain/entity/common_entity.dart';
+import '../../../common/domain/entities/common_entity.dart';
 import '../repositories/wallet_repository.dart';
 
 @injectable

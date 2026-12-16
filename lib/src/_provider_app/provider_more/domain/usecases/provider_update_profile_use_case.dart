@@ -5,7 +5,7 @@ import 'package:dio/dio.dart';
 import 'package:injectable/injectable.dart';
 
 import '../../../../../core/core.dart';
-import '../../../../common/domain/entity/users/provider_entity.dart';
+import '../../../../common/domain/entities/users/provider_entity.dart';
 import '../repositories/provider_more_repository.dart';
 
 @Injectable()

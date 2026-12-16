@@ -1,6 +1,6 @@
 import '../../../../core/core.dart';
-import '../entity/city_entity.dart';
-import '../entity/common_entity.dart';
+import '../entities/city_entity.dart';
+import '../entities/common_entity.dart';
 
 abstract class CommonRepository {
   DomainServiceType<AppLanguageEnum> changeLanguage(AppLanguageEnum lang);

@@ -12,7 +12,7 @@ import '../../../../../material/inputs/validator_field/validator_field.dart';
 import '../../../../../material/spin_kit_loading_widget.dart';
 import '../../../../../material/toast/app_toast.dart';
 import '../../../../authentication/presentation/update_phone/update_phone_page.dart';
-import '../../../../common/domain/entity/users/client_entity.dart';
+import '../../../../common/domain/entities/users/client_entity.dart';
 import '../../../client_main_page/models/client_main_page_tabs_enum.dart';
 import '../../../client_main_page/observer/client_main_page_observer.dart';
 import '../../domain/usecases/client_update_profile_use_case.dart';

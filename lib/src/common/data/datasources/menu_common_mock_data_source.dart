@@ -1,5 +1,5 @@
 import '../../../authentication/data/models/api_user_model.dart';
-import '../../domain/entity/menu/static_page_type_enum.dart';
+import '../../domain/entities/menu/static_page_type_enum.dart';
 import '../../domain/usecases/menu/send_contact_us_message_use_case.dart';
 import 'menu_common_data_source.dart';
 

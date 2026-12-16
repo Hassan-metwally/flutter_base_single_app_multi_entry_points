@@ -2,7 +2,7 @@ import 'package:dartz/dartz.dart';
 import 'package:injectable/injectable.dart';
 
 import '../../../../../core/core.dart';
-import '../../entity/menu/static_page_type_enum.dart';
+import '../../entities/menu/static_page_type_enum.dart';
 import '../../repositories/menu_common_repository.dart';
 
 @Injectable()

@@ -3,8 +3,8 @@ import 'package:injectable/injectable.dart';
 
 import '../../../../core/core.dart';
 import '../../../authentication/data/models/api_user_model.dart';
-import '../../domain/entity/menu/contact_us_entity.dart';
-import '../../domain/entity/menu/static_page_type_enum.dart';
+import '../../domain/entities/menu/contact_us_entity.dart';
+import '../../domain/entities/menu/static_page_type_enum.dart';
 import '../../domain/repositories/menu_common_repository.dart';
 import '../../domain/usecases/menu/send_contact_us_message_use_case.dart';
 import '../datasources/menu_common_data_source.dart';

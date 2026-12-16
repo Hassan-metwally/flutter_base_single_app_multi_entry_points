@@ -3,7 +3,7 @@ import 'package:injectable/injectable.dart';
 
 import '../../../../core/core.dart';
 import '../../../common/data/models/api_invoice_model.dart';
-import '../../../common/domain/entity/invoice_entity.dart';
+import '../../../common/domain/entities/invoice_entity.dart';
 import '../../domain/entities/balance_entity.dart';
 import '../../domain/entities/transaction_entity.dart';
 import '../../domain/repositories/wallet_repository.dart';
